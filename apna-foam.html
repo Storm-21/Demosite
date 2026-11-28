@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apna Foam — Furniture &amp; Foam, Prayagraj</title>
+<meta name="description" content="Apna Foam, ADA Colony, Naini, Prayagraj. Premium foam mattresses, sofas, cushions and made-to-order cuts. Home delivery available.">
+<style>
+/* ============ EASY CUSTOMIZE ============
+   Brand color -> --brand   |   accent -> --accent
+   Photos: each .thumb is a placeholder. To use a real photo,
+   replace <div class="thumb" ...>...</div> with:
+   <img class="thumb" src="your-photo.jpg" alt="Item name">
+   Map, address, hours, phone are near the bottom in clear comments.
+   ========================================== */
+:root{
+  --brand:#106b5f; --brand-dark:#0a443c; --accent:#f2a007;
+  --ink:#1c1a17; --muted:#6c665c; --cream:#faf8f4; --card:#ffffff; --line:#ece5da;
+  --wa:#25d366;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:60px 0}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.08;letter-spacing:-.5px}
+h2{font-size:clamp(1.5rem,3.5vw,2rem);letter-spacing:-.3px}
+.eyebrow{color:var(--brand);font-weight:700;text-transform:uppercase;font-size:.78rem;letter-spacing:2px}
+.sub{color:var(--muted);max-width:62ch}
+.center{text-align:center}
+
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(250,248,244,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .word{font-weight:800;color:var(--brand-dark);font-size:1.15rem;line-height:1}
+.brand .word small{display:block;font-size:.62rem;letter-spacing:1.5px;color:var(--muted);font-weight:600}
+.menu{display:flex;gap:22px;align-items:center}
+.menu a{text-decoration:none;font-size:.92rem;font-weight:600;color:var(--ink)}
+.menu a:hover{color:var(--brand)}
+@media(max-width:820px){.menu .links{display:none}}
+.links{display:flex;gap:22px}
+
+.btn{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:11px;padding:12px 20px;font-weight:700;text-decoration:none;cursor:pointer;font-size:.95rem;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(16,107,95,.28)}
+.btn.wa{background:var(--wa)}
+.btn.ghost{background:#fff;color:var(--brand);border:2px solid var(--brand)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:70px 0 80px}
+.blobs{position:absolute;inset:0;z-index:0}
+.blob{position:absolute;border-radius:50%;filter:blur(40px);opacity:.5;animation:float 9s ease-in-out infinite}
+.b1{width:320px;height:320px;background:#cdeee7;top:-60px;right:6%}
+.b2{width:260px;height:260px;background:#ffe3b3;bottom:-40px;left:2%;animation-delay:2s}
+.b3{width:200px;height:200px;background:#e7d9ff;top:38%;left:44%;animation-delay:4s}
+@keyframes float{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-26px) scale(1.06)}}
+.hero-grid{position:relative;z-index:1;display:grid;gap:34px;align-items:center;grid-template-columns:1fr}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.1fr .9fr}}
+.hero .chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.82rem;font-weight:600;margin-bottom:16px}
+.hero .chip .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero p.lead{color:var(--muted);font-size:1.08rem;max-width:46ch}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+/* foam visual */
+.foam{position:relative;height:300px;border-radius:26px;background:linear-gradient(160deg,var(--brand),var(--brand-dark));display:flex;align-items:flex-end;overflow:hidden;box-shadow:0 30px 60px rgba(10,68,60,.3)}
+.foam .layer{position:absolute;left:8%;right:8%;border-radius:14px;background:rgba(255,255,255,.16)}
+.foam .l1{bottom:36px;height:70px;animation:bob 4s ease-in-out infinite}
+.foam .l2{bottom:120px;height:70px;background:rgba(255,255,255,.26);animation:bob 4s ease-in-out infinite .3s}
+.foam .l3{bottom:204px;height:70px;background:rgba(255,255,255,.36);animation:bob 4s ease-in-out infinite .6s}
+.foam .tag{position:absolute;top:18px;left:18px;background:rgba(255,255,255,.9);color:var(--brand-dark);font-weight:700;padding:6px 12px;border-radius:8px;font-size:.8rem}
+@keyframes bob{0%,100%{transform:translateX(0)}50%{transform:translateX(26px)}}
+
+/* stats */
+.stats{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;margin-top:10px}
+@media(min-width:720px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat b{display:block;font-size:2rem;color:var(--brand)}
+.stat span{color:var(--muted);font-size:.85rem}
+
+/* strengths */
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(28,26,23,.1)}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:14px;border:1px solid var(--line)}
+.card h3{font-size:1.05rem;margin-bottom:4px}
+.card p{color:var(--muted);font-size:.92rem}
+
+/* filters + collections */
+.filters{display:flex;flex-direction:column;gap:14px;margin:26px 0}
+.frow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.flabel{font-weight:700;font-size:.85rem;color:var(--muted);width:110px}
+.chipf{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .15s}
+.chipf:hover{border-color:var(--brand)}
+.chipf.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.coll{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:560px){.coll{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.coll{grid-template-columns:1fr 1fr 1fr}}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .18s,box-shadow .18s;opacity:0;transform:translateY(18px)}
+.pcard.show{opacity:1;transform:none}
+.pcard:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(28,26,23,.12)}
+.thumb{height:190px;background:linear-gradient(135deg,var(--brand),var(--brand-dark));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:1rem;object-fit:cover}
+.pbody{padding:18px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.t{font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--cream);border:1px solid var(--line);color:var(--muted)}
+.t.cat{color:var(--brand)}
+.t.price{background:#fff5e4;color:#a05a00;border-color:#f6ddb4}
+.pcard h3{font-size:1.02rem;margin-bottom:4px}
+.pcard .d{color:var(--muted);font-size:.86rem;min-height:40px}
+.pcard .price{color:var(--brand);font-weight:800;margin:8px 0 12px}
+.empty{display:none;text-align:center;color:var(--muted);padding:40px}
+
+/* steps */
+.steps{display:grid;gap:16px;grid-template-columns:1fr;margin-top:26px}
+@media(min-width:760px){.steps{grid-template-columns:1fr 1fr 1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:12px}
+.step h3{font-size:1rem;margin-bottom:4px}
+.step p{color:var(--muted);font-size:.9rem}
+
+/* quotes */
+.quote{border-left:4px solid var(--brand);padding:6px 0 6px 16px;margin:20px 0;max-width:700px}
+.quote p{font-style:italic;color:var(--ink)}
+.quote cite{color:var(--muted);font-size:.85rem;font-style:normal}
+
+/* visit */
+.two{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:820px){.two{grid-template-columns:1fr 1fr}}
+.mapbox{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:280px}
+.mapbox iframe{width:100%;height:100%;min-height:280px;border:0;display:block}
+.info .row{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.info .row .ic{font-size:1.1rem}
+.info .row b{display:block}
+.info .row span{color:var(--muted);font-size:.92rem}
+
+/* footer */
+footer{background:#141310;color:#cfc7ba;text-align:center;padding:34px 18px;font-size:.88rem}
+footer .brand .word{color:#fff}
+footer a{color:#fff}
+.deliver-badge{display:inline-block;background:var(--accent);color:#3a2600;font-weight:800;padding:6px 12px;border-radius:8px;font-size:.8rem}
+
+/* float + mobile bar */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;background:var(--wa);color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;box-shadow:0 8px 20px rgba(0,0,0,.3);text-decoration:none}
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:#fff;border-top:1px solid var(--line);padding:10px;gap:10px}
+.mobile-bar .btn{flex:1;text-align:center}
+@media(min-width:760px){.mobile-bar{display:none}}
+@media(max-width:759px){.wa-float{display:none}body{padding-bottom:70px}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<!-- ============ LOGO (Apna Foam) ============ -->
+<!-- Reuse this <svg> anywhere. Soft stacked "foam layers" mark. -->
+<template id="logo">
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="#106b5f"/>
+  <rect x="9" y="24" width="22" height="6" rx="3" fill="#ffffff" opacity="0.45"/>
+  <rect x="9" y="17" width="22" height="6" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="9" y="10" width="22" height="6" rx="3" fill="#ffffff"/>
+  <circle cx="31" cy="10" r="4" fill="#f2a007"/>
+</svg>
+</template>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Apna Foam home">
+      <span class="logo-slot"></span>
+      <span class="word">APNA FOAM<small>FURNITURE · PRAYAGRAJ</small></span>
+    </a>
+    <nav class="menu">
+      <div class="links">
+        <a href="#strengths">Why us</a>
+        <a href="#collections">Collections</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#visit">Visit</a>
+      </div>
+      <a class="btn wa" href="https://wa.me/919696912359?text=Hi%20Apna%20Foam!" target="_blank">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="blobs"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Foam &amp; Furniture · ADA Colony, Naini</span>
+        <h1>Comfort you can<br>cut to size.</h1>
+        <p class="lead">Premium foam mattresses, sofas, cushions and made-to-order cuts — with home delivery across Prayagraj. Pick what you need, we cut it to your size.</p>
+        <div class="chip"><span class="dot"></span> Home delivery available in Prayagraj</div>
+        <div class="row">
+          <a class="btn wa" href="https://wa.me/919696912359?text=Hi%20Apna%20Foam%2C%20I%27m%20looking%20for%20foam." target="_blank">WhatsApp us</a>
+          <a class="btn ghost" href="tel:+919696912359">Call +91 96969 12359</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="foam" role="img" aria-label="Foam layers">
+          <span class="tag">Cut to size</span>
+          <span class="layer l1"></span><span class="layer l2"></span><span class="layer l3"></span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top:44px">
+      <div class="stats reveal">
+        <div class="stat"><b data-target="8">0</b><span>Years of service</span></div>
+        <div class="stat"><b data-target="15">0</b><span>Product ranges</span></div>
+        <div class="stat"><b data-target="5000">0</b><span>Orders delivered</span></div>
+        <div class="stat"><b data-target="4">0</b><span>★ Customer rating</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRENGTHS -->
+  <section id="strengths" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow center" style="display:block">Why Apna Foam</span>
+      <h2 class="center" style="margin:8px 0 30px">Built for comfort, priced for everyone</h2>
+      <div class="grid">
+        <div class="card reveal"><div class="ic">🧱</div><h3>High-density foam</h3><p>Quality, durable foam that holds its shape — no sagging, no complaints.</p></div>
+        <div class="card reveal"><div class="ic">✂️</div><h3>Cut to your size</h3><p>Any size, any shape. Tell us your dimensions and we cut it to order.</p></div>
+        <div class="card reveal"><div class="ic">🛏️</div><h3>Wide range</h3><p>Mattress, sofa, cushion, sheets &amp; rolls and memory foam — all under one roof.</p></div>
+        <div class="card reveal"><div class="ic">🚚</div><h3>Home delivery</h3><p>We deliver across Prayagraj. Browse, order, and we bring it to your door.</p></div>
+        <div class="card reveal"><div class="ic">💰</div><h3>Fair prices</h3><p>Honest pricing with real value — no hidden charges, straight talk.</p></div>
+        <div class="card reveal"><div class="ic">🤝</div><h3>After-sale support</h3><p>A question later? We're on WhatsApp. Your comfort matters to us.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section id="collections">
+    <div class="wrap">
+      <span class="eyebrow center" style="display:block">Our collections</span>
+      <h2 class="center" style="margin:8px 0 4px">Browse by type &amp; price</h2>
+      <p class="sub center" style="margin:0 auto">Use the filters to find your range. <em>Add your own photos to any card.</em></p>
+
+      <div class="filters">
+        <div class="frow" id="catFilters">
+          <span class="flabel">Furniture</span>
+          <button class="chipf active" data-cat="all">All</button>
+          <button class="chipf" data-cat="Mattress">Mattress</button>
+          <button class="chipf" data-cat="Sofa">Sofa</button>
+          <button class="chipf" data-cat="Cushion">Cushion</button>
+          <button class="chipf" data-cat="Sheet &amp; Roll">Sheet &amp; Roll</button>
+          <button class="chipf" data-cat="Memory Foam">Memory Foam</button>
+          <button class="chipf" data-cat="Custom">Custom</button>
+        </div>
+        <div class="frow" id="priceFilters">
+          <span class="flabel">Price range</span>
+          <button class="chipf active" data-price="all">All</button>
+          <button class="chipf" data-price="u1000">Under ₹1,000</button>
+          <button class="chipf" data-price="b1000">₹1,000 – ₹5,000</button>
+          <button class="chipf" data-price="b5000">₹5,000 – ₹15,000</button>
+          <button class="chipf" data-price="b15000">₹15,000+</button>
+        </div>
+      </div>
+
+      <div class="coll" id="coll"></div>
+      <div class="empty" id="empty">No items in this filter — try another type or price range.</div>
+    </div>
+  </section>
+
+  <!-- HOW / DELIVERY -->
+  <section id="delivery" style="background:#fff">
+    <div class="wrap center">
+      <span class="eyebrow" style="display:block">How it works</span>
+      <h2 style="margin:8px 0 6px">Order from your sofa, we deliver</h2>
+      <div class="steps">
+        <div class="step reveal"><div class="n">1</div><h3>Choose &amp; share size</h3><p>Message us on WhatsApp with the product and your exact size or quantity.</p></div>
+        <div class="step reveal"><div class="n">2</div><h3>We cut &amp; ready it</h3><p>Your item is cut to size, quality-checked and packed — ready to ship.</p></div>
+        <div class="step reveal"><div class="n">3</div><h3>Delivered home</h3><p>We bring it to your door across Prayagraj. Pay on delivery, no stress.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section>
+    <div class="wrap">
+      <span class="eyebrow center" style="display:block">What people say</span>
+      <h2 class="center" style="margin:8px 0 10px">Loved across Prayagraj</h2>
+      <!-- Replace these with real Google reviews -->
+      <div class="quote reveal"><p>"Got a custom sofa cut done in a day. Quality foam, fair price, and they delivered to my home. Very helpful people."</p><cite>— Verified customer</cite></div>
+      <div class="quote reveal"><p>"Best foam mattresses in Naini area. No sagging even after a year. Recommended."</p><cite>— Verified customer</cite></div>
+      <div class="quote reveal"><p>"Asked for a specific cushion size, they made it exactly. Delivery was quick."</p><cite>— Verified customer</cite></div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section id="visit" style="background:#fff">
+    <div class="wrap">
+      <span class="eyebrow center" style="display:block">Visit / Contact</span>
+      <h2 class="center" style="margin:8px 0 30px">Find us in Naini, Prayagraj</h2>
+      <div class="two">
+        <div class="info">
+          <div class="row"><div class="ic">📍</div><div><b>Apna Foam</b><span>MMD-32, ADA Colony, Naini, Prayagraj, Uttar Pradesh 211008</span></div></div>
+          <div class="row"><div class="ic">📞</div><div><b>Phone / WhatsApp</b><span><a href="tel:+919696912359">+91 96969 12359</a> · <a href="https://wa.me/919696912359" target="_blank">Chat on WhatsApp</a></span></div></div>
+          <div class="row"><div class="ic">🕒</div><div><b>Open hours</b><span>Mon – Sat, 10:00 – 20:00 · Sun, 11:00 – 15:00 <em>(confirm exact hours)</em></span></div></div>
+          <div class="row" style="border:0"><div class="ic">🚚</div><div><b>Delivery</b><span>Home delivery available across Prayagraj. <span class="deliver-badge">Delivery available</span></span></div></div>
+          <div class="row" style="border:0;margin-top:8px"><div class="ic">▶️</div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn wa" href="https://wa.me/919696912359?text=Hi%20Apna%20Foam!" target="_blank">WhatsApp</a><a class="btn ghost" href="tel:+919696912359">Call now</a></div></div>
+        </div>
+        <div class="mapbox">
+          <!-- YOUR GOOGLE MAPS EMBED (edit the src only if you move shop) -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3604.56380264605!2d81.8672014!3d25.385931600000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39854a7f42100247%3A0xba368ca03260c176!2sApna%20foam!5e0!3m2!1sen!2sin!4v1795873915258!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>APNA FOAM</b> · MMD-32, ADA Colony, Naini, Prayagraj, UP 211008<br>
+    <a href="tel:+919696912359">+91 96969 12359</a> · <a href="https://wa.me/919696912359" target="_blank">WhatsApp</a><br><br>
+    © <span id="y"></span> Apna Foam. All rights reserved.
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919696912359?text=Hi%20Apna%20Foam!" target="_blank" aria-label="WhatsApp">💬</a>
+<div class="mobile-bar">
+  <a class="btn" href="tel:+919696912359">Call</a>
+  <a class="btn wa" href="https://wa.me/919696912359?text=Hi%20Apna%20Foam!" target="_blank">WhatsApp</a>
+</div>
+<script>
+/* ---- Logo: put the SVG mark into the header ---- */
+document.querySelectorAll('.logo-slot').forEach(function(el){
+  el.innerHTML = document.getElementById('logo').innerHTML;
+});
+
+/* ---- Footer year ---- */
+document.getElementById('y').textContent = new Date().getFullYear();
+
+/* ---- Scroll reveal ---- */
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+/* ---- Animated counters ---- */
+var cio = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){
+      var el=e.target, t=+el.getAttribute('data-target'), n=0, step=Math.max(1,Math.round(t/40));
+      var tick=function(){ n+=step; if(n<t){ el.textContent=n; requestAnimationFrame(tick);} else { el.textContent=t; } };
+      tick(); cio.unobserve(el);
+    }
+  });
+},{threshold:.5});
+document.querySelectorAll('.stat b[data-target]').forEach(function(el){ cio.observe(el); });
+
+/* ============ COLLECTION ============
+   To ADD your real products: push more objects into COLLECTIONS below.
+   Fields:
+     name   : product name
+     cat    : one of the filter categories above
+     price  : a representative price in ₹ (used only for the price filter)
+     priceLabel : the text to show, e.g. "₹1,500 – ₹3,000"
+     desc   : one short line
+     img    : optional — put "photo1.jpg" here and the card shows your photo
+   (If img is left empty, the card shows a soft placeholder block.)
+   ===================================== */
+var COLLECTIONS=[
+  {name:"Regular Foam Mattress", cat:"Mattress", price:2500, priceLabel:"₹1,500 – ₹4,000", desc:"Standard single & double sizes. Durable, high-density.", img:""},
+  {name:"Orthopedic Mattress", cat:"Mattress", price:6000, priceLabel:"₹4,000 – ₹9,000", desc:"Firmer support, good for back comfort.", img:""},
+  {name:"Sofa Set Foam", cat:"Sofa", price:4500, priceLabel:"₹3,000 – ₹8,000", desc:"Cut sofa-set foam, made to your sofa size.", img:""},
+  {name:"Sofa Cushion (Custom)", cat:"Cushion", price:600, priceLabel:"₹300 – ₹1,500", desc:"Single cushions, any size, any quantity.", img:""},
+  {name:"Backrest & Seat Cushion", cat:"Cushion", price:900, priceLabel:"₹500 – ₹2,000", desc:"Shaped cushions for sofas and chairs.", img:""},
+  {name:"Foam Sheet / Roll", cat:"Sheet & Roll", price:800, priceLabel:"₹400 – ₹1,200", desc:"Rolls & sheets by the metre, for carpenters and home use.", img:""},
+  {name:"Memory Foam Topper", cat:"Memory Foam", price:5500, priceLabel:"₹3,500 – ₹12,000", desc:"Plush top layer for a better mattress feel.", img:""},
+  {name:"Memory Foam Pillow", cat:"Memory Foam", price:1200, priceLabel:"₹600 – ₹1,800", desc:"Contour pillows, one or two packs.", img:""},
+  {name:"Car & Chair Foam", cat:"Custom", price:400, priceLabel:"₹200 – ₹1,000", desc:"Custom cuts for vehicles, chairs and furniture repair.", img:""}
+];
+
+function bucketOf(p){
+  if(p<1000) return "u1000";
+  if(p<5000) return "b1000";
+  if(p<15000) return "b5000";
+  return "b15000";
+}
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+var activeCat="all", activePrice="all";
+var coll=document.getElementById('coll'), empty=document.getElementById('empty');
+
+function render(){
+  coll.innerHTML="";
+  var shown=0;
+  COLLECTIONS.forEach(function(it){
+    var b=bucketOf(it.price);
+    if(activeCat!=="all" && it.cat!==activeCat) return;
+    if(activePrice!=="all" && b!==activePrice) return;
+    shown++;
+    var media = it.img ? '<img class="thumb" src="'+esc(it.img)+'" alt="'+esc(it.name)+'">'
+                      : '<div class="thumb">'+esc(it.name)+'</div>';
+    var wa = "https://wa.me/919696912359?text="+encodeURIComponent("Hi Apna Foam, I want to enquire about: "+it.name);
+    var card=document.createElement('div');
+    card.className="pcard";
+    card.innerHTML = media
+      + '<div class="pbody">'
+      +   '<div class="tags"><span class="t cat">'+esc(it.cat)+'</span><span class="t price">'+esc(it.priceLabel)+'</span></div>'
+      +   '<h3>'+esc(it.name)+'</h3>'
+      +   '<p class="d">'+esc(it.desc)+'</p>'
+      +   '<div class="price">'+esc(it.priceLabel)+'</div>'
+      +   '<a class="btn wa" href="'+wa+'" target="_blank">Enquire on WhatsApp</a>'
+      + '</div>';
+    coll.appendChild(card);
+    requestAnimationFrame(function(){ card.classList.add('show'); });
+  });
+  empty.style.display = shown===0 ? "block":"none";
+}
+render();
+
+document.querySelectorAll('#catFilters .chipf').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('#catFilters .chipf').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); activeCat=b.getAttribute('data-cat'); render();
+  });
+});
+document.querySelectorAll('#priceFilters .chipf').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('#priceFilters .chipf').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); activePrice=b.getAttribute('data-price'); render();
+  });
+});
+</script>
+</body>
+</html>
